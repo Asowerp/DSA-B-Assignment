@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local editor settings
+.vscode/
+
+# Dataset cache and derived data
+data/cache/
+data/processed/
+
+# Training artifacts and checkpoints
+results/
+results.backup/
+checkpoint-*/
+*.pt
+*.bin
+*.safetensors
+
+# Local build outputs
+*.out
